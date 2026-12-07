@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>AI &amp; Backend Engineer</b> · CS &amp; Data Analytics @ <b>IIT Patna</b> · Bengaluru, India
+  <b>AI &amp; Backend Engineer</b> · CS @ <b>IIT Patna</b> · Bengaluru, India
 </p>
 
 <p align="center">
