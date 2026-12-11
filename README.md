@@ -99,7 +99,6 @@ A self-hosted, LaunchDarkly-style feature-flag platform: attribute-based targeti
 
 - 🧠 **LeetCode:** rating **1684** (top 14.48%) · Global Rank **1931** · **450+** problems solved · [profile](https://leetcode.com/u/NayanKar_CS/)
 - 💻 **Google Big Code 2026:** advanced to the second phase
-- 🎓 **IIT Patna Merit Scholarship**, 2023 – present
 - 📜 **Certifications:** Workato Foundations Level 1 (2026) · [Oracle AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=6B5CC3AD39667E95056B4ACA1654BB5F3697BBF5A8FF2EF5D4EE1841AFF2ED8D) · [Decode DSA in C++](https://pwskills.com/learn/certificate/05a742c7-e38b-4dda-ac99-3169c4ce3dc8/)
 
 <p align="center">
